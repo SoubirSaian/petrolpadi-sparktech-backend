@@ -4,9 +4,9 @@
   "description": "it's a backend server based on node and express.",
   "main": "index.js",
   "scripts": {
-    "dev": "nodemon --watch src --exec ts-node src/server.ts",
-    "build": "tsc",
-    "start": "node dist/server.js",
+    "dev": "node init && nodemon --watch src --exec ts-node src/server.ts",
+    "build": "node init && tsc",
+    "start": "node init && node dist/server.js",
     "create-module": "ts-node src/app/create_module_tem.ts module"
   },
   "keywords": [],
@@ -42,11 +42,10 @@
     "mongoose": "^8.19.4",
     "multer": "^2.0.2",
     "node-cron": "^4.2.1",
+    "node-fetch": "^3.3.2",
     "nodemailer": "^7.0.10",
     "winston": "^3.18.3",
     "winston-daily-rotate-file": "^5.0.0",
     "zod": "^4.1.12"
   }
 }
-
-
